@@ -1,0 +1,63 @@
+{
+  "name": "react19-compiler-rsc-agent-flow",
+  "version": "1.0.0",
+  "description": "Autonomous Multi-Agent Workflow Designer powered by React 19 Compiler, Next.js 15 React Server Components, Server Actions, @xyflow/react, and Clean Architecture.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "eslint \"src/**/*.ts*\" \"tests/**/*.ts*\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.5.9",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.48"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.27.0",
+    "@next/eslint-plugin-next": "^15.5.9",
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitest/coverage-v8": "^3.1.4",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "eslint": "^9.27.0",
+    "eslint-plugin-react-compiler": "^19.1.0-rc.2",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.1.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.33.1",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^3.1.4"
+  },
+  "engines": {
+    "node": "^20.3.0 || >=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "keywords": [
+    "react-19",
+    "react-compiler",
+    "nextjs-15",
+    "react-server-components",
+    "server-actions",
+    "xyflow",
+    "react-flow",
+    "ai-agents",
+    "dag-workflow",
+    "clean-architecture",
+    "typescript",
+    "vitest"
+  ],
+  "author": "David E. Hernandez G <sordost2001@gmail.com> (https://github.com/davhernandezgo)",
+  "license": "MIT"
+}
